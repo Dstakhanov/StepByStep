@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StepByStep</string>
+    <string name="add_project">Добавить проект</string>
+    <string name="add_task">Добавить задачу</string>
+    <string name="no_projects">Нет проектов. Нажмите +, чтобы добавить.</string>
+    <string name="no_tasks">Нет задач. Нажмите +, чтобы добавить.</string>
+    <string name="project_title">Проект</string>
+    <string name="task_title">Задача</string>
+    <string name="tasks_title">Список задач</string>
+    <string name="hint_project_name">Название проекта</string>
+    <string name="hint_description">Краткое описание</string>
+    <string name="hint_target_count">Кол-во задач для завершения</string>
+    <string name="hint_task_name">Название задачи</string>
+    <string name="effect_on_progress">Влияние на прогресс</string>
+    <string name="plus_label">+1 (двигает)</string>
+    <string name="minus_label">−1 (замедляет)</string>
+    <string name="save">Сохранить</string>
+    <string name="saved">Сохранено</string>
+    <string name="delete">Удалить</string>
+    <string name="add">Добавить</string>
+    <string name="added_tasks">Решённые задачи</string>
+    <string name="pick_task">Выберите задачу</string>
+    <string name="effect">Эффект</string>
+    <string name="error_name_required">Введите название</string>
+    <string name="project_deleted">Проект «%1$s» удалён</string>
+    <string name="task_deleted">Задача «%1$s» удалена</string>
+    <string name="save_project_first">Сначала сохраните проект</string>
+    <string name="no_tasks_available">Нет доступных задач — добавьте их в общем списке</string>
+    <string name="open_tasks">Список задач</string>
+</resources>
